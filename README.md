@@ -1,5 +1,3 @@
-# drive-prestige-ma-site
-Landing page for Drive Prestige MA Auto Services
 <!DOCTYPE html>
 <html lang="en">
 <head>
